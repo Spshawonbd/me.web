@@ -1,0 +1,275 @@
+*{ margin: 0;
+padding: 0;}
+.open-sans- {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+header { 
+  background-color: #fff8f3;
+  padding-top: 50px;
+  background:url("../images/developer.png"),url("../images/header_bg.png"),#fff8f3 ;
+  background-position: 23px 38px,bottom right;
+  background-repeat: no-repeat;
+  
+} 
+.logo{
+  font-size: 30px;
+  font-weight: 1000;
+}
+.name{
+  color: #FD6E0A;
+}
+nav .menu{
+  display: flex;
+  list-style-type:none;
+  gap: 51px;
+  align-items: center;
+  
+
+}
+nav{
+  width:71%;
+  max-width:1140px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn{
+
+  background: #FD6E0A;
+ border: none;
+ padding: 18px 35px;
+ border-radius: 5px;
+ color:#fff8f3;
+ font-size: 20px;
+ cursor: pointer;
+}
+
+.section-heading{
+  max: width 827px;
+  text-align:center;
+  margin: 0 auto;
+}
+.section-heading h2 {
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+.section-heading p{
+font-size: 18px;
+margin-bottom: 30px;
+line-height: 30px;
+color: #757575;
+}
+#bennar {
+  margin: 47px 38px 0 230px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  }
+#bennar  .bennar-content{
+  max-width: 585px;
+}
+#bennar  .bennar-content h2{
+font-size: 45px;
+font width: 600;
+color :#474747;
+margin-bottom: 5px;
+
+}
+
+#bennar .bennar-image img{
+  max-width: 585px;
+  vartical-aling:middle;
+ 
+}
+#bennar  .bennar-content h1{
+  font-size: 85px;
+  font-weight: bold;
+  color :#181818;
+  margin-bottom: 20px;
+}
+#bennar  .bennar-content p{
+ 
+font-size: 18px;
+color:#757575;
+line-hight:30px;
+margin-bottom: 30px;
+}
+
+
+
+#about{
+  padding-top: 130px;
+  
+}
+#about .about-containar{
+  width: 71%;
+  max-width: 1140px;       
+  margin: 0 auto;          
+  background-color: #fff8f3;
+  text-align: center;
+  padding: 131px 156px;     
+}
+
+#about .about-containar .about-info{
+
+  display: flex;
+  justify-content: space-around;
+}
+.about-info .info-card p{
+  font-size: 20px;
+
+line-height: 30px;
+color: #757575;
+}
+about-info .info-card h4{
+  font-size: 20px;
+}
+
+#skills {
+
+width: 1140px;
+margin: 0 auto;
+margin-top: 30px;
+
+}
+#skills .skill-containe{
+
+  width: 71%;
+  max-width: 1140px;
+  margin: 0% auto;
+}
+#skills .skill-containe  {
+
+  display: flex;
+  gap: 24px;
+}
+ .skill-card {
+  padding: 30px;
+   max-width:  150px; 
+  box-shadow: 0 6px 50px 0 #00000030;
+}
+.skill-card img{
+
+  max-width: 30px;
+  margin-bottom: 25px;
+
+}
+.skill-card h3{
+  font-size: 20px;
+  color: #181818;
+  margin-bottom: 20px;
+}
+.skill-card p {
+
+  font-size: 16px;
+color:#757575;
+line-hight:28px;
+
+}
+
+.skill-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+ .text-centar{ text-align:center;
+                    transform: translateY(-20px);}
+
+
+#resume{
+  padding: 130px;
+}
+.resume-contanier hr{
+  margin: 30px 0;
+
+}
+#resume .resume-contanier{
+
+  width: 71%;
+  max-width: 1140px;
+  margin: 113px auto 0;
+  display: flex;
+  gap: 24px;
+}
+ .section-tittle{
+
+  color: #474747;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+.resume-card{
+max-width: 511px;
+margin-right: 47px;
+
+}
+ .resume-card .card-tittle{
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #474747;
+ }
+ .resume-card .card-info{
+  font-size: 20px;
+  font-weight:600px;
+  margin-bottom: 20px;
+  color: #757575;
+ }
+  .resume-card .card-text{
+  font-size: 16px;
+  line-height: 28px;
+  font-weight:600px;
+  
+  color: #757575;
+ }
+ footer{
+  margin-top: 130px;
+background-color: #fff8f3;
+padding: 130px 0;
+ }
+  
+ footer .footer-containar{
+  width: 71%;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  gap: 116px;
+ }
+ .footer-containar .social{
+  max-width: 562px;
+ }
+ .footer-containar h2{
+  color: #181818;
+  font-size: 35px;
+  margin-bottom: 20px;
+ }
+ .footer-containa p{
+  color: #474747;
+  line-height: 28px;
+  font-size: 16;
+    margin-bottom: 30px;
+ }
+ .footer-containa .icons a {
+  margin-right: 24px;
+
+
+ }
+.footer-containar form input,
+.footer-containar textarea
+{
+  width: 461px;
+  padding: 18px 31px;
+  margin-bottom: 24px;
+  border: none;
+border-radius: 5px;
+color: #757575;
+}
+.bennar-image{
+  display: flex;
+}
+
+  
